@@ -11,6 +11,16 @@
 <meta property="og:image" content="https://natomyum.github.io/podglad.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="ikona.svg" type="image/svg+xml">
+<script>
+// Jasno od wschodu do zachodu słońca, ciemno po zachodzie. Miejsce czytelnika bierzemy ze strefy czasowej, bez pytania o lokalizację.
+(()=>{const R=Math.PI/180,tz=Intl.DateTimeFormat().resolvedOptions().timeZone,
+[la,lo]={'Europe/Warsaw':[52.1,19.4],'Asia/Bangkok':[13.7,100.5],'Asia/Shanghai':[39.9,116.4]}[tz]||[50,-new Date().getTimezoneOffset()/4];
+const sun=t=>{const d=t/864e5-10957.5,g=(357.529+.98560028*d)*R,q=280.459+.98564736*d,L=(q+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=23.439*R,
+ra=Math.atan2(Math.cos(e)*Math.sin(L),Math.cos(L)),dec=Math.asin(Math.sin(e)*Math.sin(L)),H=(280.46062+360.98564737*d+lo)*R-ra;
+return Math.asin(Math.sin(la*R)*Math.sin(dec)+Math.cos(la*R)*Math.cos(dec)*Math.cos(H))/R};
+const set=()=>{document.documentElement.dataset.theme=sun(Date.now())<-.833?'dark':'light'};
+set();setInterval(set,6e4);document.addEventListener('visibilitychange',set)})();
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#06232a);--ink:light-dark(#06343d,#e9f6f4);--soft:light-dark(#48686e,#a5c6c8);--sea:light-dark(#075e68,#083a44);--pink:light-dark(#c2452a,#ff9d7a);--ac:light-dark(#0b7f88,#6fd0cf);--tint:light-dark(#e3f4f2,#0d3640);
