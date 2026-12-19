@@ -24,8 +24,8 @@ set();setInterval(set,6e4);document.addEventListener('visibilitychange',set)})()
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#06232a);--ink:light-dark(#06343d,#e9f6f4);--soft:light-dark(#48686e,#a5c6c8);--sea:light-dark(#075e68,#083a44);--pink:light-dark(#c2452a,#ff9d7a);--ac:light-dark(#0b7f88,#6fd0cf);--tint:light-dark(#e3f4f2,#0d3640);
---s1:light-dark(#ffc845,#0f2c52);--s2:light-dark(#ffb59a,#b5507c);--glow:light-dark(#fff3cf,#ffc48a);--sun:light-dark(#ff6b45,#ffe0a3);--far:light-dark(#eba08f,#6d4a7c);--mid:light-dark(#a9807f,#3f4270);--r1:light-dark(#d09a78,#3c5474);--r2:light-dark(#3c5f63,#12273f);--l1:light-dark(#4d8f4a,#1f5550);--l2:light-dark(#1c5a47,#0f3339);--w1:light-dark(#f7a58c,#8d4a78);--w2:light-dark(#22a3a4,#14586a);--w3:light-dark(#075e68,#083a44)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+--s1:light-dark(#ffc845,#0f2c52);--s2:light-dark(#ffb59a,#b5507c);--glow:light-dark(#fff3cf,#c9cdea);--sun:light-dark(#ff6b45,#f3efdf);--far:light-dark(#eba08f,#6d4a7c);--mid:light-dark(#a9807f,#3f4270);--r1:light-dark(#d09a78,#3c5474);--r2:light-dark(#3c5f63,#12273f);--l1:light-dark(#4d8f4a,#1f5550);--l2:light-dark(#1c5a47,#0f3339);--w1:light-dark(#f7a58c,#8d4a78);--w2:light-dark(#22a3a4,#14586a);--w3:light-dark(#075e68,#083a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=light] .moon{display:none}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Sarabun,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Kanit,system-ui,sans-serif;font-weight:600;line-height:1.04;letter-spacing:-.015em;margin:0;text-wrap:balance}
 .w{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}a{color:inherit}img{max-width:100%}[hidden]{display:none!important}
@@ -71,6 +71,7 @@ h1{font-size:min(calc(20px + 5.2vw),10.6vw,108px);line-height:.96;letter-spacing
 <linearGradient id="au" x2="1"><stop stop-color="var(--gold)"/><stop offset="1" stop-color="var(--golddk)"/></linearGradient>
 <linearGradient id="m" x2="0" y2="1"><stop stop-color="var(--w1)"/><stop offset=".2" stop-color="var(--w2)"/><stop offset=".48" stop-color="var(--w3)"/></linearGradient></defs>
 <circle cx="800" cy="400" r="104" fill="var(--sun)"/>
+<g class="moon"><path fill="#c9cfd6" opacity=".28" d="M800 296a104 104 0 1 0 0 208 104 104 0 0 0 64-186 104 104 0 0 1-100 164 104 104 0 0 1 36-186z"/><g fill="#b4bdc9" opacity=".5"><path d="M730 352c10-22 36-26 46-12s-4 24-14 34-10 26-24 24-18-24-8-46z"/><path d="M808 322c14-8 36-2 40 12s-12 20-26 16-26-20-14-28z"/><circle cx="866" cy="376" r="13"/><circle cx="726" cy="424" r="9"/><circle cx="790" cy="388" r="7"/><circle cx="842" cy="352" r="5"/><circle cx="752" cy="324" r="5"/><circle cx="880" cy="412" r="7"/></g></g>
 <path fill="url(#f)" d="M-600 500V400c60-60 110-40 150 10 30-100 110-110 150 10 20-120 90-150 130-30 40-70 90-70 120 0 14-120 92-150 120-20 30-50 70-40 90 30 12-90 70-100 92 10 20-30 50-10 60 90zM520 500c4-70 24-118 54-118 34 0 38 60 56 118zM1030 500c0-120 30-170 70-166 50 4 50 100 80 166z"/>
 <path fill="url(#n)" d="M-600 500V330c50-30 80 10 100 60 30-70 90-60 110 20 30-30 60 0 80 90zM150 500c-6-60 0-110 20-150 24-30 62-20 72 18 26 20 18 84 32 132zM318 500c2-50 6-84 26-92 26-6 34 40 46 92z"/>
 <path fill="url(#l)" d="M620 503c26-26 62-18 84-26 40-14 150-14 196 0 24 6 46 10 56 26z"/>
