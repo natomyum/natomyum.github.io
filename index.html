@@ -167,7 +167,7 @@ main.w{padding-block:clamp(40px,5vw,72px)}main h2{font-size:clamp(30px,4vw,44px)
 footer{background:var(--sea);color:#fff;padding-block:40px}footer p{margin:0;font:500 22px/1.3 Kanit,sans-serif}
 @media(max-width:760px){.step{margin:0 0 0 auto}#posts .when{align-items:center}#posts article{grid-template-columns:minmax(0,1fr)}.when{display:flex;align-items:baseline;gap:12px}.when b{font-size:28px}}
 </style>
-<main class="w"><h2>Dziennik pokładowy</h2><div id="strip"></div><div id="posts"><p>Wczytuję wpisy…</p></div></main>
+<main class="w"><h2>Dzień po dniu</h2><div id="strip"></div><div id="posts"><p>Wczytuję wpisy…</p></div></main>
 </div>
 
 <style>
@@ -239,13 +239,13 @@ const groups=()=>[['Start','house',[0]],...legs.map(l=>[l[4][0],l[4][1],l[2]])].
 // Pasek dni: w dzienniku przełącza wpis pod spodem, w otwartym wpisie przechodzi do innego dnia
 const strip=(cur,link)=>`<nav class="strip" aria-label="Wybierz dzień">${groups().map(([n,i,ds])=>`<div class="grp" style="--n:${ds.length}"><h3>${ico(i)}${n}</h3><div>${ds.map(d=>{const p=posts.find(p=>p.day===d),f=p&&photos(p)[0],at=`class="tile" aria-label="Dzień ${d}, ${esc(p?.title)}"${p?.id===cur?' aria-current="true"':''}`,x=`${f?`<img src="${esc(f.src)}" alt="" loading="lazy">`:''}<b>${d}</b>`;return !p?`<span class="tile off" aria-label="Dzień ${d}, jeszcze bez wpisu">${x}</span>`:link?`<a href="#${esc(p.id)}" ${at}>${x}</a>`:`<button type="button" data-id="${esc(p.id)}" ${at}>${x}</button>`}).join('')}</div></div>`).join('')}</nav>`;
 const centre=box=>{const n=box.querySelector('.strip'),t=n?.querySelector('[aria-current]');if(t)n.scrollLeft+=t.getBoundingClientRect().left-n.getBoundingClientRect().left-(n.clientWidth-t.offsetWidth)/2};
-const pick=id=>{const p=posts.find(p=>p.id===id)||posts[0];if(!p){$('strip').innerHTML=strip('');$('posts').innerHTML='<p>Tu będziemy pisać dzień po dniu. Pierwszy wpis już wkrótce.</p>';return}sel=p.id;
+const pick=id=>{const p=posts.find(p=>p.id===id)||posts[0];if(!p){$('strip').innerHTML=strip('');$('posts').innerHTML='<p>Pierwszy wpis już wkrótce.</p>';return}sel=p.id;
  if(!$('strip').children.length)$('strip').innerHTML=strip(sel);
  $('strip').querySelectorAll('button').forEach(b=>b.dataset.id===sel?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
  $('posts').innerHTML=card(p);centre($('strip'))};
 const full=p=>{const i=posts.indexOf(p),nx=posts[i-1],pv=posts[i+1],l=(q,t)=>q?`<a href="#${esc(q.id)}"><small>${t}</small>${esc(q.title)}</a>`:'';
 const g=(q,t)=>q?`<a href="#${esc(q.id)}" aria-label="${t}: ${esc(q.title)}"><i></i></a>`:'<span><i></i></span>';
-return `<div class="topbar"><div class="w top"><a href="#start">← Dziennik</a>${posts.length>1?`<div class="go">${g(pv,'Poprzedni dzień')}${label(p)}${g(nx,'Następny dzień')}</div>`:''}</div></div><div class="w">${posts.length>1?strip(p.id,true):''}<div class="head">${when(p)}${tag(p)}<h2 tabindex="-1">${esc(p.title)}</h2><p>${esc(p.lead)}</p></div></div>${p.cover?fig(p.cover,'cover',false):''}<div class="read">${p.body.map(block).join('')}${p.food||p.surprise?`<dl class="notes">${p.food?`<div><dt>Smak dnia</dt><dd>${esc(p.food)}</dd></div>`:''}${p.surprise?`<div><dt>Zaskoczenie dnia</dt><dd>${esc(p.surprise)}</dd></div>`:''}</dl>`:''}<nav class="nextprev" aria-label="Inne wpisy">${l(pv,'Poprzedni wpis')}${l(nx,'Następny wpis')||'<a href="#start"><small>Ciąg dalszy nastąpi</small>Wróć do dziennika</a>'}</nav></div>`};
+return `<div class="topbar"><div class="w top"><a href="#start">← Wszystkie dni</a>${posts.length>1?`<div class="go">${g(pv,'Poprzedni dzień')}${label(p)}${g(nx,'Następny dzień')}</div>`:''}</div></div><div class="w">${posts.length>1?strip(p.id,true):''}<div class="head">${when(p)}${tag(p)}<h2 tabindex="-1">${esc(p.title)}</h2><p>${esc(p.lead)}</p></div></div>${p.cover?fig(p.cover,'cover',false):''}<div class="read">${p.body.map(block).join('')}${p.food||p.surprise?`<dl class="notes">${p.food?`<div><dt>Smak dnia</dt><dd>${esc(p.food)}</dd></div>`:''}${p.surprise?`<div><dt>Zaskoczenie dnia</dt><dd>${esc(p.surprise)}</dd></div>`:''}</dl>`:''}<nav class="nextprev" aria-label="Inne wpisy">${l(pv,'Poprzedni wpis')}${l(nx,'Następny wpis')||'<a href="#start"><small>Ciąg dalszy nastąpi</small>Wróć do wszystkich dni</a>'}</nav></div>`};
 const go=()=>{const p=posts.find(p=>p.id===location.hash.slice(1)),wasHome=!$('home').hidden;
  if(p){if(wasHome)homeY=scrollY;pics=photos(p);pick(p.id);$('post').innerHTML=full(p);$('home').hidden=true;$('post').hidden=false;centre($('post'));scrollTo(0,0);$('post').querySelector('h2').focus({preventScroll:true})}
  else{$('home').hidden=false;$('post').hidden=true;centre($('strip'));if(!wasHome)scrollTo(0,homeY)}};
