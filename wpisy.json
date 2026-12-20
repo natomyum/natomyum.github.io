@@ -1,1 +1,63 @@
-[]
+[
+ {
+  "id": "przed-wylotem",
+  "day": 0,
+  "date": "",
+  "place": "Jeszcze w domu",
+  "title": "Wesele się skończyło. My nie.",
+  "lead": "Dwa małżeństwa, jedna podróż poślubna i piętnaście dni z dala od zimy. Startujemy 29 grudnia.",
+  "cover": {
+   "src": "zdjecia/d00-1.jpg",
+   "alt": "Nasza czwórka śpiewa z rękami w górze na weselu Agi i Maćka",
+   "caption": "Wesele Agi i Maćka. Próba generalna przed Tajlandią.",
+   "w": 1800,
+   "h": 1200
+  },
+  "body": [
+   {
+    "p": "Na tym zdjęciu z naszego wesela śpiewamy, a przynajmniej tak nam się wtedy wydawało. Dźwięk na szczęście się nie zachował."
+   },
+   {
+    "p": "Wiktoria i Kacper wzięli ślub w czerwcu, my we wrześniu. W podróż poślubną jedzie się zwykle we dwoje, ale im dłużej o tym rozmawialiśmy, tym bardziej wychodziło nam, że we czworo będzie weselej. Kto pierwszy rzucił „jedźmy razem”, nikt już nie pamięta. I dobrze, bo w razie czego nie będzie kogo winić."
+   },
+   {
+    "h": "Kto tu kogo oprowadza"
+   },
+   {
+    "p": "Dla Agi to już siódma wyprawa do Tajlandii, więc przewodniczkę mamy z głowy. Maciek leci trzeci raz i zdążył się nauczyć, że w sprawach jedzenia lepiej jej słuchać. Wiktoria i Kacper zobaczą to wszystko po raz pierwszy i trochę im zazdrościmy, bo pierwszej miski tom yum na miejscu nie da się powtórzyć. Ostrzegamy ich tylko, że „trochę ostre” to po tajsku groźba."
+   },
+   {
+    "h": "Plan, póki jeszcze go mamy"
+   },
+   {
+    "p": "Wylecimy w zimowych kurtkach, a wylądujemy tam, gdzie nikt ich nie potrzebuje. Po drodze przesiądziemy się w Pekinie, prześpimy jedną noc w Bangkoku i rano polecimy dalej na południe, do Krabi. Tam wreszcie zwolnimy, bo przed nami dziewięć dni wśród skał, które wyrastają prosto z morza, jakby ktoś zapomniał dorysować resztę lądu."
+   },
+   {
+    "p": "Zamieszkamy w hotelu Venice Krabi Villa, który na swoją nazwę uczciwie zapracował. Domki stoją tam nad laguną, a między namorzynami pływają tajskie gondole. Poranną kawę wypijemy nad samą wodą i nikt nie będzie nas poganiał. Takie miejsca aż się proszą o podróż poślubną, więc przywozimy od razu dwie."
+   },
+   {
+    "p": "Do Krabi dotrzemy akurat w sylwestra, więc wieczorem pojedziemy na plażę w Ao Nang. Nikt nie będzie marzł ani szukał drugiej rękawiczki. Staniemy boso na ciepłym piasku, posłuchamy morza i pożegnamy rok, w którym cała nasza czwórka powiedziała „tak”. Północ wybije u nas sześć godzin wcześniej niż w Polsce, więc sprawdzimy 2027 rok jako pierwsi i damy Wam znać, czy jest w porządku."
+   },
+   {
+    "p": "Na ostatnie dni wrócimy do Bangkoku, który po spokojnym Krabi wyda nam się pewnie jeszcze głośniejszy. Obejdziemy świątynie, przepadniemy na zakupach, a wieczorem wjedziemy na dach wieżowca i wzniesiemy toast nad światłami miasta. Do domu przywieziemy opaleniznę, za ciężkie walizki i więcej historii, niż zmieści ten blog."
+   },
+   {
+    "map": true
+   },
+   {
+    "h": "Zabieramy Was ze sobą"
+   },
+   {
+    "p": "Jeśli internet pozwoli, codziennie napiszemy o tym, co nas zachwyciło, rozśmieszyło albo zaskoczyło na talerzu. Łódka na górze strony popłynie razem z nami, a numery na mapie zapalą się, gdy dotrzemy na miejsce. Nasze loty możecie śledzić na żywo."
+   },
+   {
+    "p": "Walizki są jeszcze otwarte, ale odliczanie już trwa."
+   },
+   {
+    "p": "Aga, Maciek, Wiktoria i Kacper"
+   }
+  ],
+  "food": "",
+  "surprise": ""
+ }
+]
