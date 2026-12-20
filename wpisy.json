@@ -36,6 +36,25 @@
     "p": "Zamieszkamy w hotelu Venice Krabi Villa, który na swoją nazwę uczciwie zapracował. Domki stoją tam nad laguną, a między namorzynami pływają tajskie gondole. Poranną kawę wypijemy nad samą wodą i nikt nie będzie nas poganiał. Takie miejsca aż się proszą o podróż poślubną, więc przywozimy od razu dwie."
    },
    {
+    "pair": [
+     {
+      "src": "zdjecia/hotel-1.jpg",
+      "alt": "Domki na palach nad laguną i basen, w tle skały o zachodzie słońca",
+      "caption": "Fot. Venice Krabi Villa Resort",
+      "w": 1050,
+      "h": 700
+     },
+     {
+      "src": "zdjecia/hotel-2.jpg",
+      "alt": "Drewniane wnętrze domku z dużym łóżkiem i wanną przy kolorowym oknie",
+      "caption": "Fot. Venice Krabi Villa Resort",
+      "w": 1022,
+      "h": 653
+     }
+    ],
+    "land": true
+   },
+   {
     "p": "Do Krabi dotrzemy akurat w sylwestra, więc wieczorem pojedziemy na plażę w Ao Nang. Nikt nie będzie marzł ani szukał drugiej rękawiczki. Staniemy boso na ciepłym piasku, posłuchamy morza i pożegnamy rok, w którym cała nasza czwórka powiedziała „tak”. Północ wybije u nas sześć godzin wcześniej niż w Polsce, więc sprawdzimy 2027 rok jako pierwsi i damy Wam znać, czy jest w porządku."
    },
    {
