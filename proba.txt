@@ -1,1 +1,7 @@
-próba zapisu z zadania
+Próba odczytu z 22 Dec 2026 - żaden adres się nie wczytał, brak odczytanych godzin.
+
+https://www.flightradar24.com/data/flights/ca737?swieze=22a
+{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}
+
+https://www.flightradar24.com/data/flights/ca980?swieze=22a
+{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}
