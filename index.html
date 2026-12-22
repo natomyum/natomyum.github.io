@@ -261,7 +261,7 @@ const fig=(f,c='',lazy=true)=>`<figure class="${c}"><button data-s="${esc(f.src)
 // Mapa podróży (poglądowa): numer zapala się po dotarciu na miejsce. Railay nie ma daty, zapali je wpis z "stop":6. Wpis z "stop" podlinkuje miejsce na liście.
 const stops=[['Warszawa','29.12','Żegnamy zimę. Bez żalu.','2026-12-28T23:00Z'],['Pekin','30.12','Półmetek i czas rozprostować nogi.','2026-12-30T03:25Z'],['Bangkok','30.12','Lądujemy o 18:05, rano znikamy.','2026-12-30T11:05Z'],['Krabi','31.12-9.01','Dziewięć nocy w domku nad laguną.','2026-12-31T04:45Z'],['Ao Nang','31.12','Północ na plaży, w Polsce 18:00.','2026-12-31T12:00Z'],['Railay','w planie','Plaża pod pionowymi skałami, odcięta od dróg. Dopływa się tam długą łodzią, taką jak na okładce.',''],['Znów Bangkok','9-12.01','Tu walizki nabiorą wagi.','2027-01-09T04:20Z'],['Dom','12.01','O 17:20 wracamy do kurtek.','2027-01-12T16:20Z']];
 // Gdzie jesteśmy teraz: liczy się ostatni lot, który doleciał (prawdziwe godziny z loty.json, bez nich rozkład). W powietrzu żadne miejsce nie świeci.
-const arr={CA738:2,CA959:3,FD3212:4,PG262:7,CA980:2,CA737:8},came=f=>!live(f)&&(act(f).landed||Date.now()>=eta(f));
+const arr={CA738:2,CA959:3,FD3212:4,PG262:7,CA980:2,CA737:8},came=f=>!act(f).cancelled&&!live(f)&&(act(f).landed||Date.now()>=eta(f));
 const here=()=>{if(inAir())return;const t=Date.now(),f=legs.flatMap(l=>l[3]).filter(came).pop();if(!f)return t>=Date.parse('2026-12-28T23:00Z')?1:undefined;
 return f[0]==='FD3212'&&t>=Date.parse('2026-12-31T12:00Z')&&t<Date.parse('2026-12-31T20:00Z')?5:arr[f[0]]};
 const trip=home=>{const cur=here(),at=n=>posts.find(p=>p.stop===n),by=n=>legs.flatMap(l=>l[3]).find(f=>arr[f[0]]===n),ok=n=>at(n)||(by(n)?came(by(n)):stops[n-1][3]&&Date.now()>=Date.parse(stops[n-1][3]))?' ok':'',nxt=stops.findIndex((s,i)=>s[3]&&!ok(i+1))+1,foc=cur||nxt||stops.length;
@@ -297,10 +297,10 @@ const block=b=>b.map?trip():b.p?`<p>${esc(b.p)}</p>`:b.h?`<h3 role="heading" ari
 const tag=p=>p.draft?'<span class="tag">Szkic do poprawienia</span>':'';
 const when=p=>`<div class="when"><b>${label(p)}</b><span>${esc(where(p))}</span></div>`;
 // Lot na żywo: od 15 min po planowym starcie do godziny po planowym lądowaniu
-// loty.json: prawdziwe godziny ze statusu lotu, np. {"CA738":{"dep":"2026-12-29T18:47Z","eta":"2026-12-30T02:50Z","landed":false}}. Bez wpisu liczy się rozkład.
+// loty.json: prawdziwe godziny ze statusu lotu, np. {"CA738":{"dep":"2026-12-29T18:47Z","eta":"2026-12-30T02:50Z","landed":false}}. Odwołany lot: {"CA738":{"cancelled":true}}. Bez wpisu liczy się rozkład.
 let real={};
 const act=f=>real[f[0]]||{},dep=f=>Date.parse(act(f).dep||f[4]),eta=f=>act(f).eta?Date.parse(act(f).eta):Date.parse(f[5])+dep(f)-Date.parse(f[4]);
-const live=f=>{const t=Date.now();return !act(f).landed&&t>dep(f)+(act(f).dep?0:9e5)&&t<eta(f)+36e5};
+const live=f=>{const t=Date.now();return !act(f).landed&&!act(f).cancelled&&t>dep(f)+(act(f).dep?0:9e5)&&t<eta(f)+36e5};
 const map=f=>'https://www.flightradar24.com/'+f[3],page=f=>'https://www.flightradar24.com/data/flights/'+f[0].toLowerCase();
 const inAir=()=>legs.flatMap(l=>l[3]).find(live);
 // Statystyki lotu liczone z rozkładu i odległości między lotniskami; prawdziwe dane ma Flightradar24
