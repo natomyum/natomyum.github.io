@@ -1,3 +1,51 @@
+Próba WebSearch + WebFetch z 22 grudnia 2026, ok. 09:27 UTC
+Otwierane tylko linki zwrócone przez WebSearch, najwyżej 3 na lot. Wiek kopii liczony do 09:27 UTC.
+Wynik: żaden link nie dał godzin z 21 ani 22 grudnia 2026.
+
+== CA737 Pekin - Warszawa ==
+
+1. https://www.flightstats.com/v2/flight-tracker/CA/737
+Wczytał się bez zgody: tak
+Najnowszy ukończony lot: brak potwierdzonego (lot z 6 listopada 2026 był jeszcze w powietrzu, wcześniejsze bez statusu)
+Godziny (6 listopada): start planowy 14:10, faktyczny 14:44 CST; lądowanie planowe 17:20, przewidywane 17:22 CET; status Departed, On time
+retrieved_at: 2026-11-06 15:38 UTC (stored copy), wiek ok. 45 dni 18 godz.
+
+2. https://www.radarbox.com/data/flights/CA737
+Wczytał się bez zgody: nie wczytał się, ale prośby o zgodę nie było
+Komunikat: REDIRECT DETECTED, Status: 302 Found, przekierowanie do https://www.airnavradar.com/data/flights/CA737
+Adresu docelowego nie otwierano, bo nie zwróciło go WebSearch. Brak godzin i retrieved_at.
+
+3. https://ae.trip.com/flights/status-ca737/
+Wczytał się bez zgody: tak
+Najnowszy ukończony lot: 15 grudnia 2026, start 14:19, lądowanie 16:08, Arrived
+Godziny (16 grudnia, En route): start planowy 14:00, podany 14:14; lądowanie planowe 17:20, przewidywane 16:21
+retrieved_at: 2026-12-16 09:02 UTC (stored copy), wiek ok. 6 dni
+
+== FD3212 Don Mueang - Krabi ==
+
+4. https://www.flightstats.com/v2/flight-tracker/FD/3212
+Wczytał się bez zgody: tak
+Najnowszy ukończony lot: 10 listopada 2026, Arrived, On time
+Godziny: start planowy 10:20, faktyczny 10:19; lądowanie planowe 11:45, faktyczne 11:40 (+07)
+retrieved_at: 2026-11-10 07:46 UTC (stored copy), wiek ok. 42 dni 2 godz.
+
+5. https://www.airportia.com/flights/fd3212/bangkok/krabi/
+Wczytał się bez zgody: tak
+Najnowszy lot ze statusem Landed: 10 listopada 2026, 10:32 / 11:37 (12 listopada: 10:56 / 12:05, ale status Delayed)
+Godziny (13 listopada, status Unknown): start planowy 10:20, przewidywany 10:34; lądowanie planowe 11:45, przewidywane 11:50 (UTC+7)
+retrieved_at: 2026-11-13 07:23 UTC (stored copy), wiek ok. 39 dni 2 godz.
+
+6. https://www.trip.com/flights/status-fd3212
+Wczytał się bez zgody: tak
+Najnowszy ukończony lot: 26 listopada 2026, Arrived
+Godziny: start planowy 10:20, faktyczny 10:42; lądowanie planowe 11:45, faktyczne 11:45
+retrieved_at: 2026-11-26 06:20 UTC (stored copy), wiek ok. 26 dni 3 godz.
+
+Wyszukiwanie extended (po jednym na lot) zwróciło tylko tytuły i adresy, bez godzin.
+Nowych linków z niego nie otwierano, bo limit 3 na lot był już wykorzystany.
+
+======== Poprzednia próba ========
+
 Próba odczytu z 22 Dec 2026 - żaden adres się nie wczytał, brak odczytanych godzin.
 
 https://www.flightradar24.com/data/flights/ca737?swieze=22a
