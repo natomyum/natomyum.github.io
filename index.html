@@ -260,10 +260,11 @@ const img=(f,lazy)=>`<img src="${esc(f.src)}" alt="${esc(f.alt)}"${f.w?` width="
 const fig=(f,c='',lazy=true)=>`<figure class="${c}"><button data-s="${esc(f.src)}" aria-label="Powiększ: ${esc(f.alt)}">${img(f,lazy)}</button>${f.caption?`<figcaption>${esc(f.caption)}</figcaption>`:''}</figure>`;
 // Mapa podróży (poglądowa): numer zapala się po dotarciu na miejsce. Railay nie ma daty, zapali je wpis z "stop":6. Wpis z "stop" podlinkuje miejsce na liście.
 const stops=[['Warszawa','29.12','Żegnamy zimę. Bez żalu.','2026-12-28T23:00Z'],['Pekin','30.12','Półmetek i czas rozprostować nogi.','2026-12-30T03:25Z'],['Bangkok','30.12','Lądujemy o 18:05, rano znikamy.','2026-12-30T11:05Z'],['Krabi','31.12-9.01','Dziewięć nocy w domku nad laguną.','2026-12-31T04:45Z'],['Ao Nang','31.12','Północ na plaży, w Polsce 18:00.','2026-12-31T12:00Z'],['Railay','w planie','Plaża pod pionowymi skałami, odcięta od dróg. Dopływa się tam długą łodzią, taką jak na okładce.',''],['Znów Bangkok','9-12.01','Tu walizki nabiorą wagi.','2027-01-09T04:20Z'],['Dom','12.01','O 17:20 wracamy do kurtek.','2027-01-12T16:20Z']];
-// Gdzie jesteśmy teraz, według planu. W samolocie żadne miejsce nie świeci.
-const stays=[[1,'2026-12-28T23:00Z','2026-12-29T18:30Z'],[2,'2026-12-30T03:25Z','2026-12-30T05:45Z'],[3,'2026-12-30T11:05Z','2026-12-31T03:20Z'],[4,'2026-12-31T04:45Z','2026-12-31T12:00Z'],[5,'2026-12-31T12:00Z','2026-12-31T20:00Z'],[4,'2026-12-31T20:00Z','2027-01-09T02:50Z'],[7,'2027-01-09T04:20Z','2027-01-11T18:30Z']];
-const here=()=>{const t=Date.now();return(stays.find(([,a,b])=>t>=Date.parse(a)&&t<Date.parse(b))||[])[0]};
-const trip=home=>{const cur=here(),nxt=stops.findIndex(s=>s[3]&&Date.now()<Date.parse(s[3]))+1,foc=cur||nxt||stops.length,at=n=>posts.find(p=>p.stop===n),ok=n=>at(n)||stops[n-1][3]&&Date.now()>=Date.parse(stops[n-1][3])?' ok':'';
+// Gdzie jesteśmy teraz: liczy się ostatni lot, który doleciał (prawdziwe godziny z loty.json, bez nich rozkład). W powietrzu żadne miejsce nie świeci.
+const arr={CA738:2,CA959:3,FD3212:4,PG262:7,CA980:2,CA737:8},came=f=>!live(f)&&(act(f).landed||Date.now()>=eta(f));
+const here=()=>{if(inAir())return;const t=Date.now(),f=legs.flatMap(l=>l[3]).filter(came).pop();if(!f)return t>=Date.parse('2026-12-28T23:00Z')?1:undefined;
+return f[0]==='FD3212'&&t>=Date.parse('2026-12-31T12:00Z')&&t<Date.parse('2026-12-31T20:00Z')?5:arr[f[0]]};
+const trip=home=>{const cur=here(),at=n=>posts.find(p=>p.stop===n),by=n=>legs.flatMap(l=>l[3]).find(f=>arr[f[0]]===n),ok=n=>at(n)||(by(n)?came(by(n)):stops[n-1][3]&&Date.now()>=Date.parse(stops[n-1][3]))?' ok':'',nxt=stops.findIndex((s,i)=>s[3]&&!ok(i+1))+1,foc=cur||nxt||stops.length;
 return `<div class="map">${$('mapT').innerHTML.replace(/(id="|url\(#)(mt|mg|mk|ml|tc)\b/g,`$1${home?'h':'p'}$2`).replace(/class="pin" data-n="(\d)"/g,(_,n)=>`class="pin${ok(+n)}${+n===cur?' cur':''}" data-n="${n}"`).replace(/class="rt( on)?" data-to="(\d)"/g,(_,o,n)=>`class="rt${o||''}${ok(+n)}"`)}<ol class="stops">${stops.map(([n,d,t],i)=>`<li class="${ok(i+1)}${i+1===cur?' cur':''}${i+1===foc?' foc':''}" data-n="${i+1}"><i>${i+1}</i><b>${at(i+1)?`<a href="#${esc(at(i+1).id)}">${n}</a>`:n}</b><time>${i+1===cur?'tu jesteśmy':d}</time><span>${esc(t)}</span></li>`).join('')}</ol>${home?'<button type="button" class="all" aria-expanded="false">Cała trasa</button>':''}</div>`};
 // Ruch po trasie: samolot, auto i łódź po kolei, z czasem przejazdu u góry. Loty według rozkładu, auto i łódź w przybliżeniu.
 const rides=[['Warszawa - Pekin','8 h 55 min',0,2500],['Pekin - Bangkok','5 h 20 min',0,2100],['Bangkok - Krabi','1 h 25 min',0,1600],['Hotel - Ao Nang','ok. 15 min autem',1,2900],['Hotel - Railay','ok. 15 min łodzią',2,3600],['Krabi - Bangkok','1 h 30 min',0,1600],['Bangkok - Pekin','4 h 40 min',0,2000],['Pekin - Warszawa','10 h 20 min',0,2600]];
@@ -282,14 +283,13 @@ const hmap=()=>{const o=$('hmap').querySelector('.open');$('hmap').innerHTML=tri
 const mark=e=>{const m=e.target.closest?.('.map');if(!m)return;const n=e.target.closest('[data-n]')?.dataset.n;if(!n&&e.type==='click')return;m.querySelectorAll('[data-n]').forEach(x=>x.classList.toggle('sel',x.dataset.n===n))};
 for(const k of['post','hmap'])for(const e of['mouseover','click'])$(k).addEventListener(e,mark);
 $('hmap').addEventListener('click',e=>{const b=e.target.closest('.all');if(!b)return;const o=b.parentElement.classList.toggle('open');b.textContent=o?'Zwiń':'Cała trasa';b.setAttribute('aria-expanded',o)});
-hmap();let spot=here();setInterval(()=>{if(here()!==spot){spot=here();hmap();days()}},6e4);
 const block=b=>b.map?trip():b.p?`<p>${esc(b.p)}</p>`:b.h?`<h3 role="heading" aria-level="2">${esc(b.h)}</h3>`:b.photo?fig(b.photo,b.size==='full'?'full':b.size==='wide'?'wide':''):b.pair?`<div class="pair${b.land?' land':''}">${b.pair.map(f=>fig(f)).join('')}</div>`:b.quote?`<blockquote>„${esc(b.quote)}”<cite>${esc(b.by)}</cite></blockquote>`:'';
 const tag=p=>p.draft?'<span class="tag">Szkic do poprawienia</span>':'';
 const when=p=>`<div class="when"><b>${label(p)}</b><span>${esc(where(p))}</span></div>`;
 // Lot na żywo: od 15 min po planowym starcie do godziny po planowym lądowaniu
 // loty.json: prawdziwe godziny ze statusu lotu, np. {"CA738":{"dep":"2026-12-29T18:47Z","eta":"2026-12-30T02:50Z","landed":false}}. Bez wpisu liczy się rozkład.
 let real={};
-const act=f=>real[f[0]]||{},dep=f=>Date.parse(act(f).dep||f[4]),eta=f=>Date.parse(act(f).eta||f[5]);
+const act=f=>real[f[0]]||{},dep=f=>Date.parse(act(f).dep||f[4]),eta=f=>act(f).eta?Date.parse(act(f).eta):Date.parse(f[5])+dep(f)-Date.parse(f[4]);
 const live=f=>{const t=Date.now();return !act(f).landed&&t>dep(f)+(act(f).dep?0:9e5)&&t<eta(f)+36e5};
 const map=f=>'https://www.flightradar24.com/'+f[3],page=f=>'https://www.flightradar24.com/data/flights/'+f[0].toLowerCase();
 const inAir=()=>legs.flatMap(l=>l[3]).find(live);
@@ -332,8 +332,8 @@ $('strip').onclick=choose;$('posts').onclick=choose;
 addEventListener('claude:export',e=>e.detail.setRows('#posts',posts.map(p=>({'Dzień':p.day,'Miejsce':p.place,'Tytuł':p.title,'Wstęp':p.lead,'Treść':p.body.map(b=>b.p||b.h||'').filter(Boolean).join(' ')}))));
 $('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').onclick=()=>$('box').close();
 $('box').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
-days();let was=inAir();setInterval(()=>{const f=inAir();if(f!==was){was=f;days()}else if(f)tick(f)},30000);
-const getReal=()=>fetch('loty.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{const n=JSON.stringify(d);if(n!==JSON.stringify(real)){real=d;was=inAir();days()}}).catch(()=>{});
+days();hmap();let was=inAir(),spot=here();const fresh=()=>{was=inAir();spot=here();days();hmap()};setInterval(()=>{const f=inAir();if(f!==was||here()!==spot)fresh();else if(f)tick(f)},30000);
+const getReal=()=>fetch('loty.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{const n=JSON.stringify(d);if(n!==JSON.stringify(real)){real=d;fresh()}}).catch(()=>{});
 getReal();setInterval(getReal,3e5);
 fetch('wpisy.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  posts=d.sort((a,b)=>b.day-a.day);const now=posts[0]?.day||0;
