@@ -217,7 +217,7 @@ blockquote{margin:24px 0 48px;font:500 clamp(22px,2.6vw,30px)/1.25 Kanit,sans-se
 .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin:16px 0 0;padding:26px;background:var(--tint)}.notes dt{font:600 20px Kanit,sans-serif;color:var(--pink)}.notes dd{margin:4px 0 0}
 .nextprev{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;margin-top:56px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}.nextprev a{font:500 22px/1.2 Kanit,sans-serif;text-decoration:none;padding-block:8px}.nextprev a:hover{color:var(--pink)}.nextprev small{display:block;font:16px Sarabun,sans-serif;color:var(--soft)}
 
-@media(min-width:601px){.read>p{text-align:justify;hyphens:auto;hyphenate-limit-chars:8 4 4}}
+.read>p{text-align:justify;hyphens:manual;text-wrap:wrap}
 .map{margin:22px 0 44px;display:grid;grid-template-columns:1.12fr 1fr;border-radius:20px;overflow:hidden;color:#fff;background:light-dark(#075e68,#0b3644);--w:#fff;--gl:light-dark(#23b5b0,#2b6f8a);--t1:light-dark(#ffd977,#f3c469);--t2:light-dark(#ff9163,#d9705f);--t3:light-dark(#ffa066,#df815f);--g1:light-dark(#b8660f,#8a4a1c);--g2:#fff3d6;--g3:light-dark(#c2452a,#8f2f35);--k1:light-dark(#b98d74,#4a6587);--k3:light-dark(#6f6259,#2a3f60);--k4:light-dark(#e6b995,#7189a8);--k2:light-dark(#1f6b4c,#1c5149);--k5:light-dark(#63b06a,#3f8f78);--k6:light-dark(#03343b,#051b28);--k7:light-dark(#ffe2a8,#b79f86);--lit:#ff7d5c}
 .mp{display:block;width:100%;height:100%;mask:linear-gradient(90deg,#000 92%,#0000)}.nb{fill:light-dark(#0c6a73,#103f50)}.tsh{fill:#03191d;opacity:.28}.wv path{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;opacity:.28}
 .ct{font:600 17px Kanit,sans-serif;fill:#fff;paint-order:stroke;stroke:light-dark(#075e68,#0b3644);stroke-width:4.5px;stroke-linejoin:round}
@@ -297,7 +297,12 @@ const mark=e=>{const m=e.target.closest?.('.map');if(!m)return;const n=e.target.
  const h=(e.type==='mouseover'&&n)||m.dataset.on;m.querySelectorAll('[data-n]').forEach(x=>x.classList.toggle('sel',x.dataset.n===h))};
 for(const k of['post','hmap'])for(const e of['mouseover','click','keydown'])$(k).addEventListener(e,mark);
 $('hmap').addEventListener('click',e=>{const b=e.target.closest('.all');if(!b)return;const o=b.parentElement.classList.toggle('open');b.textContent=o?'Zwiń':'Cała trasa';b.setAttribute('aria-expanded',o)});
-const block=b=>b.map?trip():b.p?`<p>${esc(b.p)}</p>`:b.h?`<h3 role="heading" aria-level="2">${esc(b.h)}</h3>`:b.photo?fig(b.photo,b.size==='full'?'full':b.size==='wide'?'wide':''):b.pair?`<div class="pair${b.land?' land':''}">${b.pair.map(f=>fig(f)).join('')}</div>`:b.quote?`<blockquote>„${esc(b.quote)}”<cite>${esc(b.by)}</cite></blockquote>`:'';
+// Miękkie łączniki w dłuższych słowach, żeby wyjustowany tekst nie miał dziur także w telefonach, które nie dzielą polskich słów same. Nazw własnych nie dzielimy.
+const syl=t=>t.replace(/(?<!\p{L})\p{Ll}{6,}/gu,w=>{const u=w.match(/dzi|rz|sz|cz|ch|dz|dź|dż|[bcćdfghjklłmnńprsśtwzźż]i(?=[aąeęoóu])|./gu),V=x=>/^[aąeęioóuy]$/.test(x||''),
+ // które dwie spółgłoski zostają razem na początku sylaby: pr, kl, tw, st, śn, mni
+ on=(a,b)=>/^(r|rz|l|ł|w|li|wi|ri)$/.test(b)&&/^(b|p|d|t|g|k|ch|f|s|z|sz|ś)$/.test(a)||/^[sś]$/.test(a)&&!/^(s|sz|ś)$/.test(b)||a==='m'&&b==='ni';
+ let o='',n=0;u.forEach((x,i)=>{if(!V(x)&&i&&n>2&&w.length-n>2){const one=V(u[i+1])&&!(!V(u[i-1])&&on(u[i-1],x)),two=!V(u[i+1])&&V(u[i+2])&&on(x,u[i+1]);if(one||two)o+='\u00ad'}o+=x;n+=x.length});return o});
+const block=b=>b.map?trip():b.p?`<p>${esc(syl(b.p))}</p>`:b.h?`<h3 role="heading" aria-level="2">${esc(b.h)}</h3>`:b.photo?fig(b.photo,b.size==='full'?'full':b.size==='wide'?'wide':''):b.pair?`<div class="pair${b.land?' land':''}">${b.pair.map(f=>fig(f)).join('')}</div>`:b.quote?`<blockquote>„${esc(b.quote)}”<cite>${esc(b.by)}</cite></blockquote>`:'';
 const tag=p=>p.draft?'<span class="tag">Szkic do poprawienia</span>':'';
 const when=p=>`<div class="when"><b>${label(p)}</b><span>${esc(where(p))}</span></div>`;
 // Lot na żywo: od 15 min po planowym starcie do godziny po planowym lądowaniu
