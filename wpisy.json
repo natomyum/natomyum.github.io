@@ -78,5 +78,138 @@
   ],
   "food": "",
   "surprise": ""
+ },
+ {
+  "id": "lecimy",
+  "day": 1,
+  "date": "29 grudnia",
+  "place": "w drodze",
+  "title": "Kolacja nad Estonią, śniadanie nad Mongolią",
+  "lead": "",
+  "body": [
+   {
+    "p": "29 grudnia. Tę datę mieliśmy w głowach tak długo, że aż dziwnie było obudzić się i odkryć, że to już dziś."
+   },
+   {
+    "p": "Święta jeszcze pachniały w domu, a my już zapinaliśmy walizki. Punkt 12:30 ruszyliśmy do Warszawy, bo o 19:30 czekał na nas samolot do Pekinu. Towarzyszył nam deszcz, chwilami ulewny, ale droga mijała spokojnie i po nieco ponad trzech godzinach byliśmy na miejscu."
+   },
+   {
+    "h": "Najpierw kiss, potem fly"
+   },
+   {
+    "p": "Odprawa przez internet nie chciała z nami współpracować, więc na kiss&fly pożegnaliśmy Agę i Wiktorię, które poszły sprawdzić, co nas czeka. My z Kacprem odstawiliśmy samochód na parking pięć minut dalej. Ledwo zgasł silnik, a obok stał już kierowca gotowy odwieźć nas na lotnisko. Tak szybko nie wracaliśmy do żon chyba nigdy."
+   },
+   {
+    "p": "Stanęliśmy we czworo w hali odlotów i dopiero wtedy to do nas dotarło. Podwójna podróż poślubna właśnie się zaczęła."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d01-lotnisko.jpg",
+     "alt": "Nasza czwórka w hali odlotów, w tle świąteczne światełka i stanowiska odprawy",
+     "caption": "Na lotnisku jeszcze święta, w głowach już palmy.",
+     "w": 1800,
+     "h": 1033
+    }
+   },
+   {
+    "h": "Honeymoon x2"
+   },
+   {
+    "p": "Zwiady się opłaciły, bo do odprawy stanęliśmy prawie na początku kolejki. Resztę zrobiła Aga, która z właściwą sobie otwartością zdradziła pani przy okienku, że to nasz honeymoon. Zadziałało jak zaklęcie. Dostaliśmy miejsca przy wyjściu bezpieczeństwa, a z nimi tyle przestrzeni na nogi, że Pekin od razu wydał się bliżej."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d01-samolot.jpg",
+     "alt": "Nasza czwórka uśmiecha się w kabinie samolotu przed startem",
+     "caption": "Wszyscy na miejscach. Możemy lecieć.",
+     "w": 1733,
+     "h": 1394
+    }
+   },
+   {
+    "p": "Kontrola minęła, zanim zdążyliśmy się nią przejąć, bo nowe skanery pozwalają zostawić wszystko w plecaku. Nic już nie stało między nami a pierwszym toastem tej podróży."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d01-toast.jpg",
+     "alt": "Nasza czwórka przy stoliku w lotniskowej restauracji, na stole piwo, herbata i kawa",
+     "caption": "Pierwszy toast za podróż.",
+     "w": 1800,
+     "h": 1301
+    }
+   },
+   {
+    "h": "Kurczak czy wołowina?"
+   },
+   {
+    "p": "Wystartowaliśmy punktualnie i Warszawa szybko zamieniła się w garść świateł. Gdzieś nad Estonią podano kolację. Aga i Wiktoria wybrały kurczaka z ryżem, a my z Kacprem wołowinę z kluseczkami, i każdy był przekonany, że wybrał lepiej."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d01-kurczak.jpg",
+      "alt": "Taca z kurczakiem w sosie, ryżem, brokułami i marchewką",
+      "caption": "Drużyna kurczaka",
+      "w": 1400,
+      "h": 1050
+     },
+     {
+      "src": "zdjecia/d01-wolowina.jpg",
+      "alt": "Taca z wołowiną, kluseczkami, brokułem i marchewką",
+      "caption": "Drużyna wołowiny",
+      "w": 1400,
+      "h": 1050
+     }
+    ],
+    "land": true
+   },
+   {
+    "p": "Potem w kabinie zrobiło się cicho. Trójka śpi, a ja piszę do Was gdzieś wysoko nad chmurami. Zaraz też zamknę oczy, bo w Pekinie mamy na przesiadkę niewiele ponad dwie godziny, a Bangkok nie będzie czekał."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d01-usmiech.jpg",
+     "alt": "Uśmiechnięta dwójka z nas w fotelach samolotu",
+     "caption": "Jeszcze przed snem.",
+     "w": 1228,
+     "h": 1374
+    }
+   },
+   {
+    "h": "Pekin tuż za rogiem"
+   },
+   {
+    "p": "Dopisane rano. Obudziło nas śniadanie nad Mongolią, a na tacy czekał truskawkowy jogurt z Polski. Przeleciał z nami pół świata, żeby spotkać się z makaronem i kapustą pak choi."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d01-sniadanie.jpg",
+     "alt": "Śniadanie w samolocie: makaron z warzywami, ciastko i polski jogurt truskawkowy",
+     "caption": "Śniadanie z polskim akcentem.",
+     "w": 1600,
+     "h": 1200
+    }
+   },
+   {
+    "p": "Za oknem -53 stopnie, a do Pekinu została nam godzina i 49 minut. Na szczęście tę zimę oglądamy już tylko przez szybę."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d01-mongolia.jpg",
+     "alt": "Ekran w samolocie z mapą: samolot nad Mongolią, na dole -53 stopnie i 1002 km/h",
+     "caption": "Ponad tysiąc kilometrów na godzinę w stronę słońca.",
+     "w": 1600,
+     "h": 977
+    }
+   },
+   {
+    "p": "W Pekinie zmienimy samolot, w Bangkoku kurtki na krótkie rękawy, a potem zacznie się to, na co czekaliśmy od obu wesel. Następnym razem odezwiemy się już z Tajlandii."
+   },
+   {
+    "p": "Maciek"
+   }
+  ],
+  "food": "",
+  "surprise": ""
  }
 ]
