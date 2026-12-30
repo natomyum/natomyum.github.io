@@ -217,5 +217,144 @@
   ],
   "food": "",
   "surprise": ""
+ },
+ {
+  "id": "one-night-in-bangkok",
+  "day": 2,
+  "date": "30 grudnia",
+  "place": "Bangkok",
+  "stop": 3,
+  "title": "One night in Bangkok",
+  "lead": "",
+  "card": "Nazwisko drobnym drukiem, awaria prądu w całym kwartale i deser, który wszystko wynagrodził.",
+  "pics": [
+   "market",
+   "pekin",
+   "zakupy"
+  ],
+  "body": [
+   {
+    "song": {
+     "yt": "rgc_LRjlbTU",
+     "t": "Murray Head, One Night in Bangkok"
+    }
+   },
+   {
+    "p": "W Pekinie wylądowaliśmy tak miękko, że trudno było wyczuć, kiedy właściwie przestaliśmy lecieć. W dodatku przed czasem, więc na przesiadkę nie musieliśmy biec. Długo za to kołowaliśmy po lotnisku tak wielkim i tak pustym, jakby otwarto je tego dnia tylko dla nas."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d02-samolot.jpg",
+     "alt": "Samolot Air China przy rękawie na pustej płycie lotniska w Pekinie",
+     "caption": "Tyle Pekinu zdążyliśmy zobaczyć.",
+     "w": 1800,
+     "h": 893
+    }
+   },
+   {
+    "h": "Transfer za szybą"
+   },
+   {
+    "p": "Znak pokazywał, że odprawa transferowa jest tuż obok. I była, tylko że za szklaną ścianą. Właściwa droga prowadziła przez bramkę z napisem Health Quarantine, czyli dokładnie tę, którą człowiek odruchowo omija. Za nią przekonaliśmy się, że Chińczycy traktują kontrolę bezpieczeństwa bardzo poważnie. Na szczęście żaden powerbank nie został w Pekinie."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d02-pekin.jpg",
+     "alt": "Podświetlona fontanna na lotnisku w Pekinie, obok napis Beijing i świąteczne ozdoby",
+     "caption": "Pekin, środek dnia.",
+     "w": 1512,
+     "h": 1050
+    }
+   },
+   {
+    "p": "Samolot do Bangkoku odlatywał planowo. Tym razem dostaliśmy zwykłe fotele, ale za to wszyscy w jednym rzędzie. Załapaliśmy się na obiad, a potem na koncert dwójki maluchów, które miały nam wszystkim bardzo dużo do powiedzenia."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d02-rzad.jpg",
+     "alt": "Nasza czwórka uśmiecha się w jednym rzędzie foteli w samolocie do Bangkoku",
+     "caption": "Czwórka w jednym rzędzie.",
+     "w": 1800,
+     "h": 1251
+    }
+   },
+   {
+    "h": "Nazwisko drobnym drukiem"
+   },
+   {
+    "p": "W Bangkoku znów delikatne lądowanie. Przy kontroli paszportowej swoje odstaliśmy, za to walizki czekały już na nas równo ustawione. Kupiliśmy karty SIM, wymieniliśmy walutę i ruszyliśmy szukać busa do hotelu."
+   },
+   {
+    "p": "Kartek z nazwiskami było morze, mojego na żadnej. Dopuszczałem, że ktoś je przekręcił, więc czytałem nawet te, które były do mnie podobne tylko z daleka. Przed lotniskiem busa też nie było. I kolejny raz uratowała nas determinacja mojej żony. Aga wypatrzyła panią, która miała moje imię i nazwisko zapisane tak drobnym drukiem, że czytać je trzeba było z bliska. Ale bezbłędnie!"
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d02-bus.jpg",
+     "alt": "Aga i Wiktoria w busie jadącym do hotelu",
+     "caption": "Bus się znalazł.",
+     "w": 1452,
+     "h": 960
+    }
+   },
+   {
+    "h": "Ciemność widzę"
+   },
+   {
+    "p": "Do hotelu The Cottage Suvarnabhumi dotarliśmy porządnie zmęczeni. Wjechaliśmy windą na górę, weszliśmy do pokoi, a pięć minut później zgasło światło. Pomyślałem, że źle włożyłem kartę. Otworzyłem drzwi i okazało się, że z kartą wszystko w porządku, za to prądu nie ma w całym budynku. Cytując klasyka, ciemność widzę."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d02-hotel.jpg",
+     "alt": "Basen między dwoma skrzydłami hotelu The Cottage Suvarnabhumi, wokół palmy i czerwone leżaki",
+     "caption": "Nasz hotel w pełnym świetle. Zdjęcie: The Cottage Suvarnabhumi.",
+     "w": 800,
+     "h": 600
+    }
+   },
+   {
+    "p": "Na jedną noc w Bangkoku mieliśmy jasny plan. Ruszyliśmy na pobliski [Winner Night Market](https://maps.app.goo.gl/jiHusWbheab4xaFS7), ale ciemna była cała ulica, bo prąd zniknął w całym kwartale. Został nam niezawodny 7-Eleven. I właśnie wtedy market rozświetlił się od końca do końca, a lokalna kapela zaczęła grać."
+   },
+   {
+    "h": "Najpierw deser"
+   },
+   {
+    "p": "Zakupy mogły poczekać. Przeszliśmy między stoiskami i wybór padł na mango sticky rice, najsłynniejszy z tajskich deserów. Kleisty ryż gotuje się na parze i jeszcze ciepły zalewa słodkim mlekiem kokosowym, obok układa się plastry dojrzałego mango, a na koniec polewa całość gęstym, lekko słonym kokosowym sosem. Ryż z owocami każdy z nas zna z dzieciństwa, tylko nikt nam wtedy nie powiedział, że może smakować tak."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d02-market.jpg",
+     "alt": "Nasza czwórka przy okrągłym stoliku na nocnym markecie, na stole puste pudełko po deserze",
+     "caption": "Po mango zostało pudełko.",
+     "w": 1800,
+     "h": 1147
+    }
+   },
+   {
+    "h": "Na drugą stronę ulicy"
+   },
+   {
+    "p": "Z nową energią obraliśmy kurs na 7-Eleven, czyli tutejszą Żabkę. Świeciła po drugiej stronie drogi i w jednej chwili przypomnieliśmy sobie, co to znaczy przejść przez ulicę w Tajlandii. Nikt się tu nie zatrzymuje, więc trzeba złapać lukę, ruszyć pewnym krokiem i nie zmieniać zdania w połowie drogi."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d02-zakupy.jpg",
+     "alt": "Aga, Wiktoria i Kacper z siatkami zakupów przed sklepem 7-Eleven",
+     "caption": "Zakupy udane.",
+     "w": 1175,
+     "h": 940
+    }
+   },
+   {
+    "p": "Pierwszy dzień w Tajlandii podsumowaliśmy już w pokojach, ale krótko, bo o 7:00 ruszamy na lotnisko Don Mueang. Stamtąd lecimy do Krabi, gdzie przywitamy Nowy Rok."
+   },
+   {
+    "p": "Maciek"
+   },
+   {
+    "p": "Ps. Nie obiecuję, że jutrzejszy wpis się pojawi o czasie!"
+   }
+  ],
+  "food": "",
+  "surprise": ""
  }
 ]
