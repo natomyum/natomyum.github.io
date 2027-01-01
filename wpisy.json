@@ -362,5 +362,280 @@
   ],
   "food": "",
   "surprise": ""
+ },
+ {
+  "id": "rozowym-tuk-tukiem",
+  "day": 3,
+  "date": "31 grudnia",
+  "place": "Krabi",
+  "stop": 4,
+  "title": "Różowym tuk-tukiem w Nowy Rok",
+  "lead": "",
+  "card": "Kierowca, który skrócił drogę trzykrotnie, domek na wodzie i północ z nogami w morzu.",
+  "pics": [
+   "impreza",
+   "lampiony",
+   "tuktuk"
+  ],
+  "body": [
+   {
+    "p": "O 7:00 ruszyliśmy spod hotelu i po 40 minutach byliśmy na lotnisku Don Mueang. Formalności poszły sprawnie, więc zaczęliśmy od kawy."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-hotel.jpg",
+      "alt": "Wiktoria i Kacper z plecakami pod napisem The Cottage przy wejściu do hotelu",
+      "caption": "Spakowani przed siódmą.",
+      "w": 860,
+      "h": 1075
+     },
+     {
+      "src": "zdjecia/d03-kawa.jpg",
+      "alt": "Nasza czwórka przy kawie na lotnisku, Wiktoria fotografuje Agę",
+      "caption": "Kawa i sesja zdjęciowa.",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Potem dziewczyny zniknęły na pierwszym podczas tego wyjazdu tajskim masażu. Wróciły po pół godzinie zachwycone i zjadły jeszcze przepyszne mochi z truskawką o smaku matchy. My z Kacprem pilnowaliśmy w tym czasie startów i lądowań."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-masaz.jpg",
+      "alt": "Aga i Wiktoria na fotelach podczas masażu stóp",
+      "caption": "Dziewczyny zajęte.",
+      "w": 1580,
+      "h": 1053
+     },
+     {
+      "src": "zdjecia/d03-mochi.jpg",
+      "alt": "Dwie kulki mochi w zielonych papilotkach na dłoni",
+      "caption": "Mochi, a w środku truskawka.",
+      "w": 1401,
+      "h": 1401
+     }
+    ],
+    "fit": true
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-mikolaj.jpg",
+      "alt": "Maciek i Kacper przed wielkim dmuchanym Mikołajem na lotnisku",
+      "caption": "My też znaleźliśmy towarzystwo.",
+      "w": 1600,
+      "h": 1247
+     },
+     {
+      "src": "zdjecia/d03-lotnisko.jpg",
+      "alt": "Samolot Thai Lion Air na płycie lotniska Don Mueang w porannym słońcu",
+      "caption": "Poranek na Don Mueang.",
+      "w": 1281,
+      "h": 1600
+     }
+    ],
+    "fit": true
+   },
+   {
+    "h": "Trzy razy szybciej"
+   },
+   {
+    "p": "O 10:20 przyszła kolej na nasz samolot. W Krabi odebraliśmy bagaże, a kierowca już na nas czekał. Droga do hotelu miała zająć 45 minut. On miał jednak własną interpretację przepisów ruchu drogowego i dowiózł nas w 15."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-poklad.jpg",
+      "alt": "Nasza czwórka na pokładzie samolotu do Krabi",
+      "caption": "W drodze do Krabi.",
+      "w": 1600,
+      "h": 1080
+     },
+     {
+      "src": "zdjecia/d03-meleks.jpg",
+      "alt": "Nasza czwórka uśmiecha się w hotelowym meleksie",
+      "caption": "Ostatni odcinek już meleksem.",
+      "w": 1600,
+      "h": 1493
+     }
+    ],
+    "fit": true
+   },
+   {
+    "h": "Wioska na wodzie"
+   },
+   {
+    "p": "Na te dziewięć nocy wybraliśmy Venice Krabi Villa. Hotel nie leży w samym Ao Nang, tylko w sąsiedniej wiosce Ao Nam Mao. Działa od 2020 roku, a siedemdziesiąt domków stoi nad laguną, wśród namorzynów i pól ryżowych. Pomysł wzięto od morskich nomadów, którzy od pokoleń mieszkają tu na łodziach i w domach na palach."
+   },
+   {
+    "p": "Na powitanie dostaliśmy niebieski napar w srebrnych miseczkach. Barwi go kwiat anchan, a wystarczy dolać soku z limonki, żeby zrobił się fioletowy."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-lobby.jpg",
+      "alt": "Hotelowa recepcja z drewnianymi łodziami i choinką, pod sufitem sieci z muszlami",
+      "caption": "Łodzie stoją już w recepcji.",
+      "w": 1280,
+      "h": 1600
+     },
+     {
+      "src": "zdjecia/d03-miseczki.jpg",
+      "alt": "Cztery dłonie trzymają srebrne miseczki z niebieskim naparem",
+      "caption": "Na zdrowie.",
+      "w": 1089,
+      "h": 1361
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Nasze domki były gotowe dopiero od 15:00. Na łóżku czekały na nas dwa łabędzie z ręczników, a płatki róż były nawet w wannie."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-labedzie.jpg",
+      "alt": "Dwa łabędzie z ręczników na łóżku posypanym płatkami róż",
+      "caption": "Łabędzie zajęły łóżko pierwsze.",
+      "w": 1600,
+      "h": 1140
+     },
+     {
+      "src": "zdjecia/d03-wanna.jpg",
+      "alt": "Wanna z płatkami róż przy kolorowym oknie",
+      "caption": "Kąpiel z widokiem na witraż.",
+      "w": 1280,
+      "h": 1600
+     }
+    ],
+    "fit": true
+   },
+   {
+    "h": "No spice!"
+   },
+   {
+    "p": "Zanim odebraliśmy klucze, obejrzeliśmy okolicę, wykąpaliśmy się w basenie i wyskoczyliśmy na główną ulicę. Oczywiście też do ukochanego 7-Eleven. Na lunch usiedliśmy w knajpce obok lokalnego portu i zamówiliśmy tajskie klasyki. Na stół wjechały tom yum, sajgonki, sałatka z papai som tam, pad thai, kurczak z bazylią i ryż smażony podany w ananasie. Wszystko było pyszne. Dobrze tylko, że w ostatniej chwili krzyknęliśmy w stronę kuchni „no spice”, bo bez tego moglibyśmy nie podołać."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-lunch.jpg",
+      "alt": "Kacper je ryż z ananasa, na stole som tam, sajgonki i kurczak z bazylią",
+      "caption": "Kacper i jego ananas.",
+      "w": 1512,
+      "h": 1411
+     },
+     {
+      "src": "zdjecia/d03-chang.jpg",
+      "alt": "Aga i Wiktoria śmieją się przy stoliku z butelkami tajskiego piwa Chang",
+      "caption": "Chang to po tajsku słoń.",
+      "w": 1600,
+      "h": 1557
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Przy okazji, pad thai wcale nie jest odwiecznym tajskim daniem. Spopularyzował go dopiero rząd w latach 40., rozdając ludziom przepisy i wózki do sprzedaży makaronu."
+   },
+   {
+    "h": "Hawaje w Tajlandii"
+   },
+   {
+    "p": "W cenie noclegu mieliśmy też wejściówki na hotelowego sylwestra w hawajskim stylu. Dostaliśmy kwiaty na szyję i usiedliśmy do kolacji wśród świec i ananasów. Był bufet z tajskimi i europejskimi daniami, muzyka na żywo, tajskie tańce ludowe i pokaz sztuk walki. Hotel prowadzą muzułmanie, więc alkoholu się tu nie kupi, ale własne piwko na basenie nikomu nie przeszkadza."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-mostek.jpg",
+      "alt": "Nasza czwórka wieczorem na mostku między domkami",
+      "caption": "W drodze na Hawaje.",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "zdjecia/d03-impreza.jpg",
+      "alt": "Nasza czwórka w kwiatowych naszyjnikach pod różową bramą z napisem Venice Krabi Party 2027",
+      "caption": "Gotowi na 2027.",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "fit": true
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d03-kolacja.jpg",
+     "alt": "Nasza czwórka przy stole z ananasami i świecami, w tle bufet",
+     "caption": "Ostatnia kolacja w starym roku.",
+     "w": 1600,
+     "h": 864
+    }
+   },
+   {
+    "p": "My mieliśmy na resztę wieczoru inny plan. O 21:30 zamówiliśmy Graba, tutejszego Ubera. Po kwadransie byliśmy w Ao Nang. Jeszcze jedna wizyta w 7-Eleven i prosto na plażę."
+   },
+   {
+    "h": "Północ z nogami w morzu"
+   },
+   {
+    "p": "Nowy Rok witaliśmy na plaży, mocząc nogi w morzu. Bardzo polecamy! Ludzi było sporo, nad głowami strzelały fajerwerki, a w niebo leciały tysiące papierowych lampionów. Nasze też. To był już piąty sylwester, który spędziliśmy we czworo."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-lampiony.jpg",
+      "alt": "Nocna plaża w Ao Nang, ludzie na piasku i dziesiątki lampionów na niebie",
+      "caption": "Lampiony nad Ao Nang.",
+      "w": 1318,
+      "h": 1600
+     },
+     {
+      "src": "zdjecia/d03-plaza.jpg",
+      "alt": "Nasza czwórka na plaży w Ao Nang, w tle lampiony i fajerwerki",
+      "caption": "Szczęśliwego Nowego Roku!",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Po północy dało o sobie znać zmęczenie po całym dniu podróży. Złapaliśmy różowego tuk-tuka z muzyką na całą okolicę i tak wjechaliśmy do hotelu, w którym panowała już zupełna cisza. Podejrzewamy, że teraz wszyscy nas tu kojarzą. Wypiliśmy jeszcze ostatniego drinka i rozeszliśmy się do domków."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d03-ulica.jpg",
+      "alt": "Kacper i Wiktoria idą w tłumie ulicą Ao Nang pod palmami owiniętymi światełkami",
+      "caption": "Ao Nang po północy.",
+      "w": 1283,
+      "h": 1600
+     },
+     {
+      "src": "zdjecia/d03-tuktuk.jpg",
+      "alt": "Nasza czwórka w tuk-tuku podświetlonym na różowo",
+      "caption": "Głośniki też były różowe.",
+      "w": 1600,
+      "h": 1056
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Tajlandia liczy lata według kalendarza buddyjskiego, więc o północy zaczął się tu rok 2570. Obiecaliśmy sprawdzić go przed Wami. Sprawdzony, jest w porządku. A gdyby jednak komuś nie wyszedł, w kwietniu Tajowie świętują swój tradycyjny Nowy Rok, Songkran. Można zacząć jeszcze raz."
+   },
+   {
+    "p": "Maciek"
+   }
+  ],
+  "food": "",
+  "surprise": ""
  }
 ]
