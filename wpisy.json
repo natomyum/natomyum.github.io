@@ -762,7 +762,16 @@
     "fit": true
    },
    {
-    "p": "Wysiedliśmy po drugiej stronie, dlatego do celu mieliśmy około 25 minut spacerem. Najpierw obok barów, od klasycznych po te bardzo szczęśliwe, a potem przez las, w którym można spotkać warany i małpy."
+    "p": "Wysiedliśmy po drugiej stronie, dlatego do celu mieliśmy około 25 minut spacerem. Najpierw obok barów, od klasycznych po te bardzo szczęśliwe, a potem przez las, w którym można spotkać warany i małpy. Na nas małpy czekały na płocie. To lutungi, które wokół oczu mają jasne obwódki, jakby nosiły okulary. Ich młode rodzą się pomarańczowe."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d04-malpy.jpg",
+     "alt": "Lutungi z jasnymi obwódkami wokół oczu siedzą na drewnianym płocie i na drzewie w lesie na Railay",
+     "caption": "Widownia na płocie.",
+     "w": 920,
+     "h": 611
+    }
    },
    {
     "h": "Jaskinia księżniczki"
@@ -792,7 +801,19 @@
     "h": "Kurczak na horyzoncie"
    },
    {
-    "p": "Potem weszliśmy do wody. Z plaży widać Chicken Island, czyli wyspę ze skałą w kształcie głowy kurczaka. Po godzinie błogiej kąpieli i dopracowywania umiejętności snorkelingowych ruszyliśmy z powrotem. Łódka odpływa, gdy zbierze się 10 osób, więc chwilę poczekaliśmy. W Ao Nang zjedliśmy szybką obiadokolację, wybraliśmy wycieczkę i wróciliśmy do naszej wioski."
+    "p": "Potem weszliśmy do wody. Z plaży widać Chicken Island, czyli wyspę ze skałą w kształcie głowy kurczaka."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d04-phranang.jpg",
+     "alt": "Plaża Phra Nang pod słońce, zwisająca skała, kąpiący się ludzie i wapienne wyspy na horyzoncie",
+     "caption": "Phra Nang pod słońce.",
+     "w": 1600,
+     "h": 1049
+    }
+   },
+   {
+    "p": "Po godzinie błogiej kąpieli i dopracowywania umiejętności snorkelingowych ruszyliśmy z powrotem. Łódka odpływa, gdy zbierze się 10 osób, więc chwilę poczekaliśmy. W Ao Nang zjedliśmy szybką obiadokolację, wybraliśmy wycieczkę i wróciliśmy do naszej wioski."
    },
    {
     "photo": {
