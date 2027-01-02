@@ -847,7 +847,7 @@
   "lead": "",
   "card": "Spokojna plaża, kraby zamiast rybek i krótka lekcja tajskiej kuchni.",
   "pics": [
-   "spacer",
+   "d05-kokos",
    "lezymy",
    "kodam"
   ],
@@ -906,6 +906,26 @@
     "p": "Plan dnia był prosty. Kokosy w dłoń i do wody. Wiktoria doszkalała się ze snorkelingu przed jutrzejszą wycieczką, choć Khlong Muang nie ułatwiała jej zadania. Rybek nie było wcale, a na dnie leżały kamienie, na które trzeba było uważać. To jedyny minus tej plaży. Honor podwodnego świata uratowały kraby. Kąpaliśmy się tam do 15:00."
    },
    {
+    "pair": [
+     {
+      "src": "zdjecia/d05-kokos.jpg",
+      "alt": "Kacper i Maciek w kąpielówkach na plaży Khlong Muang, każdy z zielonym kokosem w dłoni",
+      "caption": "Plan dnia w realizacji.",
+      "w": 1412,
+      "h": 1600,
+      "mini": "zdjecia/d05-kokos-mini.jpg"
+     },
+     {
+      "src": "zdjecia/d05-longtaile.jpg",
+      "alt": "Drewniane longtaile przy brzegu szerokiej plaży Khlong Muang, w tle zielona wyspa",
+      "caption": "Khlong Muang też ma swoje longtaile.",
+      "w": 1600,
+      "h": 1173
+     }
+    ],
+    "fit": true
+   },
+   {
     "h": "Cztery smaki"
    },
    {
@@ -924,7 +944,35 @@
     "p": "Wszystko kręci się wokół czterech smaków, które mają się równoważyć. Za słony odpowiada sos rybny, za kwaśny limonka i tamaryndowiec, za słodki cukier palmowy, a za ostry wiadomo. Do tego dochodzą trawa cytrynowa, galangal, czyli kuzyn imbiru, liście limonki i mleczko kokosowe. Nie każde danie musi mieć wszystko naraz. Liczy się cały stół, dlatego Tajowie zamawiają kilka potraw i dzielą się nimi."
    },
    {
+    "photo": {
+     "src": "zdjecia/d05-tomyum.jpg",
+     "alt": "Miska zupy tom yum z pomidorkami i grzybami, obok sajgonki i kokos na kraciastym obrusie",
+     "caption": "Tom yum, czyli dotrzymujemy słowa z okładki.",
+     "w": 1512,
+     "h": 1310
+    }
+   },
+   {
     "p": "Podstawą jest ryż. Na tyle ważną, że tajskie „kin khao”, czyli po prostu „jeść”, dosłownie znaczy „jeść ryż”."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d05-padthai.jpg",
+      "alt": "Pad thai przykryty siateczką z jajka, obok kiełki i limonka",
+      "caption": "Pad thai pod siatką z jajka. Makaron też jest z ryżu.",
+      "w": 1512,
+      "h": 1532
+     },
+     {
+      "src": "zdjecia/d05-larb.jpg",
+      "alt": "Larb, czyli sałatka z siekanego mięsa z czerwoną cebulą, kapustą, ogórkiem i fasolką",
+      "caption": "Larb, sałatka z siekanego mięsa.",
+      "w": 1512,
+      "h": 1512
+     }
+    ],
+    "fit": true
    },
    {
     "p": "Na stole nie znajdziecie za to noża ani pałeczek. Je się łyżką, a widelec służy tylko do nagarniania jedzenia. Pałeczki dostaje się głównie do zup z makaronem, bo te przyszły z Chin."
