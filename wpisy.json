@@ -836,5 +836,110 @@
   ],
   "food": "",
   "surprise": ""
+ },
+ {
+  "id": "dzien-przed-wyspami",
+  "day": 5,
+  "date": "2 stycznia",
+  "place": "Khlong Muang",
+  "stop": 4,
+  "title": "Dzień przed wyspami",
+  "lead": "",
+  "card": "Spokojna plaża, kraby zamiast rybek i krótka lekcja tajskiej kuchni.",
+  "pics": [
+   "spacer",
+   "lezymy",
+   "kodam"
+  ],
+  "body": [
+   {
+    "p": "Wczorajsze śniadanie znamy z Agą wyłącznie z opowieści. Kacper i Wiktoria byli, widzieli i zjedli, a nam o 10:30 zostało oglądanie zdjęć. Dziś taki numer już by nie przeszedł. Przy stole stawiliśmy się we czwórkę i wreszcie wiemy, co wczoraj przespaliśmy."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d05-sniadanie.jpg",
+     "alt": "Wspólne śniadanie widziane z góry, talerze z goframi, jajecznicą i owocami na drewnianym stole",
+     "caption": "Jeden bufet, cztery różne śniadania.",
+     "w": 1600,
+     "h": 1422
+    }
+   },
+   {
+    "p": "Najedzeni ruszyliśmy do Ao Nang na zakupy."
+   },
+   {
+    "h": "Z wioski w kurort"
+   },
+   {
+    "p": "Trudno w to uwierzyć, gdy idzie się główną ulicą między sklepami, barami i biurami wycieczek, ale jeszcze czterdzieści lat temu była tu spokojna wioska rybacka. W latach 80. trafili do niej pierwsi turyści z plecakami, po nich pojawiły się proste noclegi, a reszta potoczyła się już szybko. Dziś Ao Nang to najpopularniejszy kurort w całej prowincji Krabi."
+   },
+   {
+    "h": "Plaża bez tłumów"
+   },
+   {
+    "p": "Po zakupach złapaliśmy Graba i pojechaliśmy na Khlong Muang, mniej obleganą plażę jakieś 20 minut drogi na północ od Ao Nang. W Ao Nang morze dzieli się z longtailami, które co chwilę odpływają na wyspy. Tutaj jest dużo spokojniej. Półtora kilometra jasnego piasku, spokojna woda, wapienne wyspy na horyzoncie i cień pod rzewniami. Wyglądają jak sosny, ale z sosnami nie mają nic wspólnego."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d05-spacer.jpg",
+      "alt": "Wiktoria, Kacper i Aga idą szeroką jasną plażą Khlong Muang, po prawej wysokie drzewa",
+      "caption": "Szukamy cienia.",
+      "w": 1275,
+      "h": 1600
+     },
+     {
+      "src": "zdjecia/d05-lezymy.jpg",
+      "alt": "Kacper i dziewczyny leżą na ręcznikach w cieniu drzewa, za nimi morze i zielona wyspa",
+      "caption": "Znaleziony.",
+      "w": 1369,
+      "h": 1553,
+      "mini": "zdjecia/d05-lezymy-mini.jpg"
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Khlong znaczy po tajsku kanał i rzeczywiście za częścią plaży ciągnie się kanał z namorzynami. Z jednej strony mamy więc otwarte morze, a z drugiej zieloną gęstwinę."
+   },
+   {
+    "p": "Plan dnia był prosty. Kokosy w dłoń i do wody. Wiktoria doszkalała się ze snorkelingu przed jutrzejszą wycieczką, choć Khlong Muang nie ułatwiała jej zadania. Rybek nie było wcale, a na dnie leżały kamienie, na które trzeba było uważać. To jedyny minus tej plaży. Honor podwodnego świata uratowały kraby. Kąpaliśmy się tam do 15:00."
+   },
+   {
+    "h": "Cztery smaki"
+   },
+   {
+    "p": "Po powrocie znów usiedliśmy w Kodam Kitchen. To dobra okazja, żeby napisać, na czym właściwie stoi tajska kuchnia."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d05-kodam.jpg",
+     "alt": "Czerwony szyld Kodam Kitchen nad restauracją pod strzechą, przed nią rząd zaparkowanych skuterów",
+     "caption": "Skutery też już znają adres.",
+     "w": 1337,
+     "h": 1030
+    }
+   },
+   {
+    "p": "Wszystko kręci się wokół czterech smaków, które mają się równoważyć. Za słony odpowiada sos rybny, za kwaśny limonka i tamaryndowiec, za słodki cukier palmowy, a za ostry wiadomo. Do tego dochodzą trawa cytrynowa, galangal, czyli kuzyn imbiru, liście limonki i mleczko kokosowe. Nie każde danie musi mieć wszystko naraz. Liczy się cały stół, dlatego Tajowie zamawiają kilka potraw i dzielą się nimi."
+   },
+   {
+    "p": "Podstawą jest ryż. Na tyle ważną, że tajskie „kin khao”, czyli po prostu „jeść”, dosłownie znaczy „jeść ryż”."
+   },
+   {
+    "p": "Na stole nie znajdziecie za to noża ani pałeczek. Je się łyżką, a widelec służy tylko do nagarniania jedzenia. Pałeczki dostaje się głównie do zup z makaronem, bo te przyszły z Chin."
+   },
+   {
+    "p": "Najbardziej zaskakuje chilli, bez którego trudno wyobrazić sobie tę kuchnię. Wcale nie pochodzi z Tajlandii. Przywieźli je tu Portugalczycy, a wcześniej rosło w Ameryce. Za każde „little spicy” możemy więc podziękować Europie."
+   },
+   {
+    "p": "To cały nasz dzień. Jutro wstajemy wcześnie, bo płyniemy na cztery wyspy."
+   },
+   {
+    "p": "Maciek"
+   }
+  ],
+  "food": "",
+  "surprise": ""
  }
 ]
