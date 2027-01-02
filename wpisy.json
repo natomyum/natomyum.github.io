@@ -853,16 +853,26 @@
   ],
   "body": [
    {
-    "p": "Wczorajsze śniadanie znamy z Agą wyłącznie z opowieści. Kacper i Wiktoria byli, widzieli i zjedli, a nam o 10:30 zostało oglądanie zdjęć. Dziś taki numer już by nie przeszedł. Przy stole stawiliśmy się we czwórkę i wreszcie wiemy, co wczoraj przespaliśmy."
+    "p": "Wczorajsze śniadanie znamy z Agą wyłącznie z opowieści. Kacper i Wiktoria byli, widzieli i zjedli, a nam o 10:30 zostało oglądanie zdjęć. Dziś taki numer już by nie przeszedł, choć Wiktoria i Kacper i tak nas wyprzedzili. Jeszcze przed śniadaniem poszli na siłownię. Przy stole stawiliśmy się już we czwórkę i wreszcie wiemy, co wczoraj przespaliśmy."
    },
    {
-    "photo": {
-     "src": "zdjecia/d05-sniadanie.jpg",
-     "alt": "Wspólne śniadanie widziane z góry, talerze z goframi, jajecznicą i owocami na drewnianym stole",
-     "caption": "Jeden bufet, cztery różne śniadania.",
-     "w": 1600,
-     "h": 1422
-    }
+    "pair": [
+     {
+      "src": "zdjecia/d05-silownia.jpg",
+      "alt": "Wiktoria biegnie na bieżni przy wielkim oknie z widokiem na zieleń",
+      "caption": "Siłownia przed śniadaniem.",
+      "w": 1040,
+      "h": 1430
+     },
+     {
+      "src": "zdjecia/d05-sniadanie.jpg",
+      "alt": "Wspólne śniadanie widziane z góry, talerze z goframi, jajecznicą i owocami na drewnianym stole",
+      "caption": "Jeden bufet, cztery różne śniadania.",
+      "w": 1600,
+      "h": 1422
+     }
+    ],
+    "fit": true
    },
    {
     "p": "Najedzeni ruszyliśmy do Ao Nang na zakupy."
