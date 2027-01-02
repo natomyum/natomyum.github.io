@@ -637,5 +637,168 @@
   ],
   "food": "",
   "surprise": ""
+ },
+ {
+  "id": "noworoczne-nicnierobienie",
+  "day": 4,
+  "date": "1 stycznia",
+  "place": "Railay",
+  "stop": 4,
+  "title": "Noworoczne nicnierobienie",
+  "lead": "",
+  "card": "Lunch pod złym adresem, łódka z ogonem i jaskinia, o której trudno opowiadać z powagą.",
+  "pics": [
+   "railay",
+   "longtaile",
+   "stol"
+  ],
+  "body": [
+   {
+    "p": "Nowy Rok zaczął się dla nas w dwóch turach. Kacper i Wiktoria dali radę wstać na śniadanie. Ja i Aga otworzyliśmy oczy o 10:30, kiedy było już dawno po nim. Tak to jest, gdy rok wita się na plaży."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d04-sniadanie.jpg",
+     "alt": "Kacper przy śniadaniu na tarasie nad wodą, na pierwszym planie talerz z owocami i jajkiem",
+     "caption": "Śniadanie, które nas ominęło.",
+     "w": 1589,
+     "h": 1600
+    }
+   },
+   {
+    "p": "Ustaliliśmy, że pierwszego stycznia nie robimy nic. W naszym wydaniu nic oznaczało lunch w Ao Nang, rejs łódką na Railay, spacer przez las i wizytę w jaskini, do której rybacy od lat znoszą drewniane... No właśnie, o tym za chwilę."
+   },
+   {
+    "h": "Ani widu, ani słychu"
+   },
+   {
+    "p": "Pierwszy lunch w nowym roku zasługiwał na wyjątkowe miejsce. Aga wyszukała Kodam Kitchen, która ma ponad 10 tysięcy opinii i średnią 4,7. Złapanie Graba nie było tego dnia łatwe, ale w końcu ruszyliśmy. Podekscytowani wysiadamy pod wskazanym adresem, a tam ani widu, ani słychu. Okazało się, że lokal stał się tak popularny, że przeniósł się w większe miejsce. Na szczęście niedaleko, dotarliśmy na nogach."
+   },
+   {
+    "p": "Nazwa wzięła się od właściciela, który nazywa się Ko Dam. Stali goście piszą, że nowa sala jest dwa razy większa, a kolejki i tak zostały."
+   },
+   {
+    "p": "Zamówiliśmy zielone curry i pad kra pao, czyli mięso smażone z tajską bazylią. Wiktoria i Kacper wzięli swoje pad kra pao „no spice”, a my z Agą „little spicy”. Tajskie „little” okazało się sporym wyzwaniem, więc rok zaczęliśmy na ostro."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d04-stol.jpg",
+      "alt": "Stół z pad kra pao, ryżem z jajkiem sadzonym, sajgonkami, szaszłykami satay i kokosem",
+      "caption": "Po drugiej stronie stołu „little spicy”.",
+      "w": 1600,
+      "h": 1129
+     },
+     {
+      "src": "zdjecia/d04-curry.jpg",
+      "alt": "Miska zielonego curry z tajską bazylią",
+      "caption": "Zielone curry.",
+      "w": 1406,
+      "h": 1412
+     }
+    ],
+    "fit": true
+   },
+   {
+    "h": "Łódka z ogonem"
+   },
+   {
+    "p": "Po znakomitym lunchu zajrzeliśmy do 7-Eleven i ruszyliśmy na promenadę. Podział obowiązków ustalił się sam. Dziewczyny szły bez toreb i podziwiały widoki, a my z Kacprem podziwialiśmy, ile się w tych torbach mieści. Moja jest zresztą z 7-Eleven, więc ta znajomość robi się już poważna."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d04-torby.jpg",
+     "alt": "Maciek i Kacper z wielkimi torbami na ramieniu idą promenadą w Ao Nang, przed nimi Aga bez bagażu",
+     "caption": "Bagażowi w drodze na plażę.",
+     "w": 1600,
+     "h": 1600
+    }
+   },
+   {
+    "p": "Z promenady odpływają łódki na Railay. Nie byle jakie, bo longtaile, czyli łodzie z długim ogonem. Ten ogon to wał ze śrubą na końcu, podłączony do silnika, który często pochodzi ze starego samochodu. Pierwszą taką łódź zbudowano w latach 30. ubiegłego wieku. Kolorowe wstążki na dziobie też mają swoje zadanie. Wiąże się je dla Mae Ya Nang, ducha, który opiekuje się łodzią i pasażerami."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d04-longtaile.jpg",
+      "alt": "Plaża w Ao Nang, Aga i Wiktoria idą w stronę longtaili czekających przy brzegu",
+      "caption": "Dziewczyny już wybierają łódkę.",
+      "w": 1600,
+      "h": 1593
+     },
+     {
+      "src": "zdjecia/d04-pan.jpg",
+      "alt": "Uśmiechnięty sternik longtaila, obok niego odkryty silnik",
+      "caption": "Kapitan i jego silnik.",
+      "w": 1286,
+      "h": 1600
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Railay leży na stałym lądzie, ale skały odcinają je tak skutecznie, że nie prowadzi tam żadna droga."
+   },
+   {
+    "p": "Kupiliśmy więc bilety i ruszyliśmy do łódki. Razem z nami płynęły turystki z Chin, które długo walczyły z wejściem na pokład. W końcu postanowiły pozbyć się klapek i zaczęły wrzucać je do środka. Akurat wtedy, gdy wsiadała Aga. Jednym dostała, więc rejs zaczął się dla niej jeszcze przed odpłynięciem. Po kilkunastu minutach byliśmy na miejscu."
+   },
+   {
+    "pair": [
+     {
+      "src": "zdjecia/d04-skaly.jpg",
+      "alt": "Zielone skały wyrastające z turkusowego morza, na dole fale spod łodzi",
+      "caption": "Dlatego nie ma tu drogi.",
+      "w": 1526,
+      "h": 1600
+     },
+     {
+      "src": "zdjecia/d04-railay.jpg",
+      "alt": "Dzioby longtaili z kolorowymi wstążkami i girlandami na plaży Railay, w tle wysokie wapienne skały",
+      "caption": "Railay i wstążki dla Mae Ya Nang.",
+      "w": 1489,
+      "h": 1512
+     }
+    ],
+    "fit": true
+   },
+   {
+    "p": "Wysiedliśmy po drugiej stronie, dlatego do celu mieliśmy około 25 minut spacerem. Najpierw obok barów, od klasycznych po te bardzo szczęśliwe, a potem przez las, w którym można spotkać warany i małpy."
+   },
+   {
+    "h": "Jaskinia księżniczki"
+   },
+   {
+    "p": "Szliśmy tam nie bez powodu. Na końcu plaży Phra Nang jest jaskinia pełna drewnianych członków, od całkiem małych po naprawdę ogromne. To nie żart dla turystów, tylko kapliczka. Według legendy mieszka w niej duch Phra Nang, indyjskiej księżniczki, której statek zatonął w pobliżu. Inna wersja mówi o żonie rybaka, która do końca życia czekała tu na męża."
+   },
+   {
+    "p": "Rybacy proszą ją o spokojne morze i udany połów, a w podziękowaniu przynoszą rzeźbione lingamy, czyli symbole płodności i szczęścia. Przychodzą też pary, które marzą o dziecku."
+   },
+   {
+    "h": "Kurczak na horyzoncie"
+   },
+   {
+    "p": "Potem weszliśmy do wody. Z plaży widać Chicken Island, czyli wyspę ze skałą w kształcie głowy kurczaka. Po godzinie błogiej kąpieli i dopracowywania umiejętności snorkelingowych ruszyliśmy z powrotem. Łódka odpływa, gdy zbierze się 10 osób, więc chwilę poczekaliśmy. W Ao Nang zjedliśmy szybką obiadokolację, wybraliśmy wycieczkę i wróciliśmy do naszej wioski."
+   },
+   {
+    "photo": {
+     "src": "zdjecia/d04-rejs.jpg",
+     "alt": "Nasza czwórka na pokładzie longtaila, nad głowami kamizelki ratunkowe w siatkach",
+     "caption": "Powrót do Ao Nang, kamizelki pod sufitem.",
+     "w": 1600,
+     "h": 900
+    }
+   },
+   {
+    "p": "Za dwa dni płyniemy na 4 Islands. O 9:30 ruszamy z przystani, a pierwszy przystanek to znów Phra Nang, więc z księżniczką zobaczymy się jeszcze raz. Potem Chicken Island ze snorkelingiem wśród kolorowych ryb i koralowców, a na wyspie Poda lunch na białej plaży. Na koniec Tup i Moh, dwie wysepki, między którymi podczas odpływu wyłania się piasek i można przejść z jednej na drugą. Tajowie nazywają to miejsce Thale Waek, czyli rozstępującym się morzem."
+   },
+   {
+    "p": "Po kilku intensywnych dniach przyszła pora na drzemkę. Wieczorem spotkaliśmy się jeszcze na partyjkę Wirusa, omówiliśmy plan na jutro i poszliśmy na zasłużony odpoczynek."
+   },
+   {
+    "p": "Maciek"
+   }
+  ],
+  "food": "",
+  "surprise": ""
  }
 ]
